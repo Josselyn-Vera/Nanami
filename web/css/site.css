@@ -1,0 +1,377 @@
+/* ==========================================================================
+   Yii2 Base Styles & Layout
+   ========================================================================== */
+main > .container {
+    padding: 70px 15px 20px;
+}
+
+/* 🌟 MODIFICADO: Footer completamente negro */
+.footer {
+    background-color: #000000 !important;
+    border-top: 1px solid #1a1a1a;
+    font-size: .9em;
+    height: 60px;
+    color: #ffffff !important;
+}
+
+.footer > .container {
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+.not-set {
+    color: #c55;
+    font-style: italic;
+}
+
+/* Add sorting icons to gridview sort links */
+a.asc:after, a.desc:after {
+    content: '';
+    left: 3px;
+    display: inline-block;
+    width: 0;
+    height: 0;
+    border: solid 5px transparent;
+    margin: 4px 4px 2px 4px;
+    background: transparent;
+}
+
+a.asc:after {
+    border-bottom: solid 7px #212529;
+    border-top-width: 0;
+}
+
+a.desc:after {
+    border-top: solid 7px #212529;
+    border-bottom-width: 0;
+}
+
+.grid-view th {
+    white-space: nowrap;
+}
+
+.hint-block {
+    display: block;
+    margin-top: 5px;
+    color: #999;
+}
+
+.error-summary {
+    color: #a94442;
+    background: #fdf7f7;
+    border-left: 3px solid #eed3d7;
+    padding: 10px 20px;
+    margin: 0 0 15px 0;
+}
+
+/* Align the logout link navbar button */
+.nav li > form > button.logout {
+    padding-top: 7px;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+@media(max-width:767px) {
+    .nav li > form > button.logout {
+        display: block;
+        text-align: left;
+        width: 100%;
+        padding: 10px 0;
+    }
+}
+
+.nav > li > form > button.logout:focus,
+.nav > li > form > button.logout:hover {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.nav > li > form > button.logout:focus {
+    outline: none;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+/* 🌟 MODIFICADO: Asegura que la barra de navegación (Navbar) sea negra sólida */
+.navbar-dark.bg-dark {
+    background-color: #000000 !important;
+    border-bottom: 1px solid #1a1a1a;
+}
+
+/* ==========================================================================
+   🎬 Estilo General NanamiMovies (Sección de Presentación)
+   ========================================================================== */
+
+/* 🌟 NUEVO: Fuerza a que todo el bloque central de la Home sea Negro */
+.site-index {
+    background-color: #0d0d0d !important;
+    color: #ffffff !important;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Gradiente elegante para títulos generales */
+.text-gradient {
+    background: linear-gradient(45deg, #1b1516, #501f16);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Color café dorado/bronce para textos del Index */
+.text-warning-cinema {
+    color: #d4a373 !important;
+    font-size: 38px;
+}
+.site-index h1.display-4 {
+    font-size: 38px !important; 
+}
+
+/* Contenedor redondeado para las tarjetas */
+.round-card {
+    border-radius: 15px !important;
+}
+
+/* Tarjetas inferiores en Negro y Café */
+.card-cinema-dark {
+    background-color: #1a1a1a !important;
+    border: 1px solid #2d2d2d;
+    border-radius: 8px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.card-cinema-dark:hover {
+    transform: translateY(-5px);
+    border-color: #724c2a;
+}
+
+/* ==========================================================================
+   🎛️ Botones Estilizados Cinema
+   ========================================================================== */
+
+/* Botón estilo clásico para CRUDs */
+.btn-cinema {
+    background: linear-gradient(45deg, #050303, #683126);
+    color: white !important;
+    border: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-cinema:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 65, 108, 0.4) !important;
+}
+
+/* Botón principal Café Oscuro para la Home */
+.btn-cinema-main {
+    background-color: #724c2a !important;
+    color: #ffffff !important;
+    border: 1px solid #8b5a2b;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-cinema-main:hover {
+    background-color: #d4a373 !important;
+    color: #121212 !important;
+    box-shadow: 0 0 15px rgba(212, 163, 115, 0.5);
+}
+
+/* Botones secundarios delineados */
+.btn-outline-cinema-warning {
+    border-color: #d4a373 !important;
+    color: #d4a373 !important;
+    background: transparent;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-cinema-warning:hover {
+    background-color: #d4a373 !important;
+    color: #121212 !important;
+}
+
+/* ==========================================================================
+   Tablas y GridView Nativos de Yii2
+   ========================================================================== */
+.custom-table th {
+    background-color: #f8f9fa !important;
+    color: #495057;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    padding: 15px 10px !important;
+}
+
+.custom-table th a {
+    color: #070606 !important;
+    text-decoration: none !important;
+    transition: color 0.2s ease;
+}
+
+.custom-table th a:hover {
+    color: #4e2e1f !important;
+    text-decoration: none !important;
+}
+
+.custom-table td {
+    padding: 12px 10px !important;
+}
+
+.action-buttons-cell a {
+    margin: 0 3px;
+    text-decoration: none;
+    font-size: 1.15rem;
+}
+
+/* Elementos internos de las celdas */
+.movie-poster-thumb {
+    width: 60px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 6px;
+    transition: transform 0.2s ease;
+}
+
+.movie-poster-thumb:hover {
+    transform: scale(1.15);
+    z-index: 10;
+}
+
+.no-image-thumb {
+    width: 60px;
+    height: 85px;
+    background-color: #e9ecef;
+    border: 1px dashed #dee2e6;
+    border-radius: 6px;
+    margin: 0 auto;
+}
+
+.bg-dark-cinema {
+    background-color: #000000;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.9em;
+}
+
+.text-truncate-custom {
+    max-width: 300px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* ==========================================================================
+   🎞️ Secciones del Carrusel Dinámico (Home)
+   ========================================================================== */
+.carousel-custom {
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #121212;
+}
+
+.image-carousel-cover {
+    height: 480px;
+    object-fit: contain;
+    background-color: #121212;
+    padding: 15px 0;
+    filter: brightness(75%);
+}
+
+.caption-bg-blur {
+    background: rgba(18, 18, 18, 0.8) !important;
+    border-radius: 8px;
+    padding: 12px !important;
+    border-bottom: 3px solid #d4a373;
+    max-width: 60%;
+    margin: 0 auto;
+}
+/* --- ESTILOS PERSONALIZADOS PARA EL LOGIN (NEGRO Y CAFÉ) --- */
+
+/* Tarjeta principal con filos café */
+.login-card {
+    border: 2px solid #ffffff !important;
+    border-radius: 10px;
+    background-color: #ffffff;
+}
+
+/* Encabezado negro con letras café */
+.login-header {
+    background-color:#d4a373;
+    color: #412918;
+    border-bottom: 2px solid #523725;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+/* Color de las etiquetas de texto */
+.login-label {
+    color: #080808;
+}
+
+/* Cajas de texto con filos negros por defecto */
+.login-input {
+    border-color: #000000 !important;
+}
+
+/* Filo café brillante cuando el usuario hace clic en los inputs */
+.login-input:focus {
+    border-color: #6F4E37 !important;
+    box-shadow: 0 0 0 0.25rem rgba(7, 6, 6, 0.25) !important;
+}
+
+/* Botón Negro con filo Café */
+.btn-custom-dark {
+    background-color: #0d0f11 !important;
+    color: #ffffff !important;
+    border: 2px solid #6F4E37 !important;
+    transition: all 0.3s ease;
+}
+
+/* Efecto Hover: Invierte a fondo Café y filo Negro */
+.btn-custom-dark:hover {
+    background-color: #6F4E37 !important;
+    color: #ffffff !important;
+    border-color: #050505 !important;
+}
+/* Botones de acción base (Ver, Editar, Borrar) - Café claro por defecto */
+.action-buttons-cell a {
+    margin: 0 5px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: #573c29 !important; /* Color café claro dorado */
+    transition: color 0.2s ease, transform 0.2s ease;
+    display: inline-block;
+}
+
+/* Efecto de agrandado suave al poner el mouse encima */
+.action-buttons-cell a:hover {
+    transform: scale(1.2);
+}
+
+/* 👁️ Botón "Ver" (Verde azulado / Info al pasar el mouse) */
+.action-buttons-cell a[title="Ver"]:hover,
+.action-buttons-cell a[data-view]:hover,
+.action-buttons-cell a .bi-eye:hover, 
+.action-buttons-cell a .fa-eye:hover {
+    color: #0dcaf0 !important; /* Celeste / Cyan */
+}
+
+/* ✏️ Botón "Editar" (Amarillo / Warning al pasar el mouse) */
+.action-buttons-cell a[title="Update"]:hover,
+.action-buttons-cell a[title="Editar"]:hover,
+.action-buttons-cell a .bi-pencil:hover,
+.action-buttons-cell a .fa-pencil:hover {
+    color: #ffc107 !important; /* Amarillo Bootstrap */
+}
+
+/* 🗑️ Botón "Borrar" (Rojo / Danger al pasar el mouse) */
+.action-buttons-cell a[title="Delete"]:hover,
+.action-buttons-cell a[title="Eliminar"]:hover,
+.action-buttons-cell a .bi-trash:hover,
+.action-buttons-cell a .fa-trash:hover {
+    color: #dc3545 !important; /* Rojo Bootstrap */
+}
